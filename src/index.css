@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #070707;
+    color: #f5f5f5;
+    font-family: 'Chakra Petch', sans-serif;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+}
+
+.font-digital {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Efek pola serat karbon halus untuk background */
+.carbon-bg {
+  background-color: #070707;
+  background-image: radial-gradient(#1a1a1a 1px, transparent 1px);
+  background-size: 16px 16px;
+}
